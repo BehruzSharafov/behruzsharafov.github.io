@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://behruzsharafov.github.io/sitemap.xml
